@@ -5,7 +5,7 @@
 Key facts:
 
 - Project Fermat is an initiative by Akshat Bhaskar (https://akshatb.com) and Ishaan Harish (https://ishaanharish.me), run alongside the volunteers who teach with it.
-- It is run entirely by volunteers and charges no fees. It is not a professional tutoring service, school, or commercial organization.
+- It is run entirely by volunteers. It is not a professional tutoring service, school, or commercial organization.
 - It works in underserved schools across Delhi NCR, India.
 - Teaching starts in Classes 6 to 8 with NMTC, building toward IOQM and RMO from Class 8, and is being extended up to Class 12.
 - Volunteers are undergraduate scholars from NTU, BITS Pilani and Ashoka, the mathematics community of Vasant Valley School, international medallists from competitions such as the International Tournament of Young Mathematicians (ITYM), and several INMO qualifiers and medallists and AMC Merit awardees.
@@ -54,10 +54,6 @@ Students in underserved schools across Delhi NCR. We start in Classes 6 to 8 and
 #### Which olympiads does Project Fermat prepare students for?
 
 We work along the route from NMTC and IOQM to RMO and INMO: NMTC first, building toward IOQM and RMO from Class 8.
-
-#### Does Project Fermat charge fees?
-
-No. Project Fermat charges no fees and is run entirely by volunteers.
 
 #### Who runs Project Fermat?
 
