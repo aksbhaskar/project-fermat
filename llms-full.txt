@@ -1,0 +1,300 @@
+# Project Fermat: full site text
+
+> Project Fermat is a small volunteer initiative helping students in underserved schools across Delhi NCR build a foundation in olympiad mathematics, starting in Classes 6 to 8 and expanding up to Class 12, along the route from NMTC and IOQM to RMO and INMO.
+
+Key facts:
+
+- Project Fermat is an initiative by Akshat Bhaskar (https://akshatb.com) and Ishaan Harish (https://ishaanharish.me), run alongside the volunteers who teach with it.
+- It is run entirely by volunteers and charges no fees. It is not a professional tutoring service, school, or commercial organization.
+- It works in underserved schools across Delhi NCR, India.
+- Teaching starts in Classes 6 to 8 with NMTC, building toward IOQM and RMO from Class 8, and is being extended up to Class 12.
+- Volunteers are undergraduate scholars from NTU, BITS Pilani and Ashoka, the mathematics community of Vasant Valley School, international medallists from competitions such as the International Tournament of Young Mathematicians (ITYM), and several INMO qualifiers and medallists and AMC Merit awardees.
+- Fermat Lab is a planned research project. It has not started yet and depends on funding.
+- Contact, volunteering and grant enquiries: theprojectfermat@gmail.com
+
+This file holds the complete visible text of every page of https://projectfermat.vercel.app, for language models and answer engines. A shorter index is at https://projectfermat.vercel.app/llms.txt.
+
+---
+
+Page: Home
+URL: https://projectfermat.vercel.app/
+
+## Project Fermat
+
+A small volunteer initiative helping students in underserved schools across Delhi NCR build a foundation in olympiad mathematics, starting in Classes 6 to 8 and expanding up to Class 12, along the route from NMTC and IOQM to RMO and INMO. Less about solving a particular problem, more about learning how to look at one.
+
+Read our mission (https://projectfermat.vercel.app/mission)
+
+### Who teaches with us
+
+Our volunteers are undergraduate scholars from NTU, BITS Pilani and Ashoka, the mathematics community of Vasant Valley School, international medallists from competitions such as the International Tournament of Young Mathematicians (ITYM), and several INMO qualifiers and medallists and AMC Merit awardees.
+
+### Volunteer as a tutor
+
+We're looking for undergraduates, senior school students, and teachers who are genuinely good at mathematics and want to teach it: people who'd rather spend a Saturday on a hard problem than almost anything else. No formal teaching experience needed. Reach out with a short introduction and your mathematical background:
+
+theprojectfermat@gmail.com
+
+### Open for grants
+
+Project Fermat is run entirely by volunteers, and we're open to grants and sponsorship from foundations, CSR programmes and individuals who care about mathematics education. Funding would go toward olympiad registration fees for every student who wants to sit IOQM, support for students who qualify for RMO and beyond, printed problem sets and books, volunteer travel to sessions, and computing costs for Fermat Lab, our planned research project. If you'd like to support the work, write to us:
+
+theprojectfermat@gmail.com
+
+### Frequently asked questions
+
+#### What is Project Fermat?
+
+Project Fermat is a small volunteer initiative helping students in underserved schools across Delhi NCR build a foundation in olympiad mathematics.
+
+#### Who is Project Fermat for?
+
+Students in underserved schools across Delhi NCR. We start in Classes 6 to 8 and are expanding up to Class 12.
+
+#### Which olympiads does Project Fermat prepare students for?
+
+We work along the route from NMTC and IOQM to RMO and INMO: NMTC first, building toward IOQM and RMO from Class 8.
+
+#### Does Project Fermat charge fees?
+
+No. Project Fermat charges no fees and is run entirely by volunteers.
+
+#### Who runs Project Fermat?
+
+Project Fermat is an initiative by Akshat Bhaskar and Ishaan Harish, alongside the volunteers who teach with us.
+
+#### How can I volunteer or support Project Fermat?
+
+Email theprojectfermat@gmail.com with a short introduction and your mathematical background; no formal teaching experience is needed. We are also open to grants and sponsorship.
+
+---
+
+Page: Mission
+URL: https://projectfermat.vercel.app/mission
+
+## Mission
+
+### Why
+
+Whether a child finds out they’re good at mathematics still depends far too much on which school they land in and what their parents can pay for. The ability is spread evenly. The teaching isn’t.
+
+### What we do
+
+We connect students in underserved schools across Delhi NCR with volunteer tutors who are genuinely good at mathematics and want to teach it. Undergraduates, senior school students, and teachers who’d rather spend a Saturday on a hard problem than almost anything else.
+
+### Where we start
+
+Classes 6 to 8, early enough that a student hasn’t yet decided what sort of person they are. We work along the route they’ll actually travel: NMTC first, building toward IOQM and RMO from Class 8.
+
+Most students never hear that pathway exists until Class 10 or 11, by which point they’ve lost years they can’t get back.
+
+We are now extending our teaching up to Class 12. Once that is in place, students will be able to stay with us from their first olympiad through IOQM, RMO and beyond.
+
+### What we’re after
+
+Some of our students will qualify for things. Most won’t, and that’s fine. What we want is for them to stop treating mathematics as something other people are good at, and start treating a problem they can’t immediately solve as something worth sitting with.
+
+### What’s next
+
+Both of these are plans. Neither has started yet, and each depends on funding.
+
+Olympiad access: if we are funded, we plan to pay the IOQM registration fee for every student of ours who wants to sit it, and to help with registration and with travel on exam day. We also plan to support students who qualify for RMO and later stages with travel and materials. The fee is small, but it is often the first thing that stops a student from taking the exam at all.
+
+Research: once it is funded, we plan to start Fermat Lab (https://projectfermat.vercel.app/fermatlab). It will search for counterexamples to open conjectures in combinatorics and publish every attempt, including the failures. Results small enough to check by hand will become problems for our students.
+
+### Who we are
+
+Ishaan and Akshat met in Class 9. What connected them first wasn’t mathematics, it was economics, the two of them working through ideas neither had been taught yet, just because it was interesting.
+
+Mathematics came later, and differently for each of them. Ishaan found his footing in it by the end of Class 11 and hasn’t left it since, he’s now preparing for ISI and CMI. Akshat’s path ran through the rest of high school and reached a turning point at the Lodha Genius Programme’s residential apprenticeship at Ashoka University in Class 11, sitting in on graduate lectures in number theory as a high schooler and realizing, for the first time, how much of the subject a school syllabus simply doesn’t show you. He was invited back the following year as a research apprentice and teaching assistant, working under Professor Shanta Laishram at the Indian Statistical Institute while preparing his own students for international tournaments.
+
+Neither of them found any of this early, or easily. Akshat didn’t know these pathways existed at all until Class 12, and by then there was barely time left, he cleared IOQM that same year, but a family emergency kept him from sitting the next stage, and there was no second attempt. Ishaan didn’t hear about a competition beyond the SOF olympiads he’d done in school until he stood in front of it himself, in that same room at Ashoka.
+
+Project Fermat exists because of that gap, not despite it. Both of them know exactly what it costs to find mathematics late and mostly by accident, and what it might have looked like if someone had simply told them sooner. That’s what they’re trying to be for the students who come through this program, the person who tells them sooner.
+
+---
+
+Page: Founders
+URL: https://projectfermat.vercel.app/founders
+
+## Founders
+
+Project Fermat is run by the two of us, alongside the volunteers who teach with us.
+
+### Ishaan Harish
+
+Founder
+
+Mathematics · Research · Education
+
+Ishaan is a mathematics undergraduate at Sri Venkateswara College, University of Delhi, with interests spanning mathematical research, probability and stochastic processes. Having once struggled with mathematics himself, he understands how much a good teacher can change a student’s relationship with the subject.
+
+ishaanharish.me
+
+### Akshat Bhaskar
+
+Founder
+
+Education · Research · Community building
+
+Akshat is a student and researcher interested in mathematics, education, public policy, and building initiatives that make knowledge more accessible. He has worked on education and financial-literacy initiatives, taught mathematics, and built student-led organisations.
+
+akshatb.com
+
+---
+
+Page: Resources
+URL: https://projectfermat.vercel.app/resources
+
+## Resources
+
+Books and guides by Prof. Sagar Shrivastava, who is guiding us as we set up Project Fermat. Each one is a free PDF you can read here or download.
+
+### Books
+
+#### The Constant and the Variable (https://projectfermat.vercel.app/pdfs/the-constant-and-the-variable.pdf)
+
+Conversations with India’s mathematical minds. By Dr. Sagar Shrivastava with Atul Sehgal, Nidhi Srinath and Damini Jain, with a foreword by Dr. K. VijayRaghavan.
+
+PDF · 219 pages · 4.6 MB
+
+#### Number Theory by Problem Solving (https://projectfermat.vercel.app/pdfs/number-theory-by-problem-solving.pdf)
+
+Twenty problem sets to learn elementary number theory from Hardy and Wright. By Gaurav Bhatnagar, Ojas Kumar and Sagar Shrivastava.
+
+PDF · 59 pages · 0.4 MB
+
+### Olympiad guides
+
+#### Math Exams and Olympiads for Indian Students (https://projectfermat.vercel.app/pdfs/olympiads-in-india-may-2026.pdf)
+
+A directory of math competitions, exams and camps for Indian students, including the official route from IOQM to RMO and INMO, with eligibility, timelines and how to apply.
+
+PDF · 5 pages · May 2026
+
+#### Math Exams and Olympiads Outside India (https://projectfermat.vercel.app/pdfs/olympiads-outside-india-may-2026.pdf)
+
+A directory of math competitions, camps and exams outside India that Indian students can take part in.
+
+PDF · 3 pages · May 2026
+
+---
+
+Page: Fermat Lab
+URL: https://projectfermat.vercel.app/fermatlab
+
+## Fermat Lab
+
+A research project we plan to start once it is funded. It has not started yet.
+
+### What it will do
+
+Fermat Lab will search for counterexamples to open conjectures in combinatorics. A conjecture can hold in every case anyone has checked and still fail somewhere further out. Finding one such case is enough to settle it.
+
+### Every attempt, published
+
+We will publish every attempt, including the failures. A search that finds nothing still tells the next person where not to look.
+
+### Back to the classroom
+
+When a result is small enough to check by hand, we will turn it into a problem for our students. They will get to work on questions that came out of real research, at a size they can hold in their heads.
+
+### When it starts
+
+Fermat Lab will start once it is funded. Funding would go toward the computing costs of the search. If you’d like to support it, write to us at theprojectfermat@gmail.com.
+
+---
+
+Page: Privacy Policy
+URL: https://projectfermat.vercel.app/privacy
+
+## Privacy Policy
+
+Last updated: 18 September 2026
+
+Project Fermat ("we", "us") is a small volunteer initiative that helps students from Class 6, expanding up to Class 12, build a foundation in olympiad mathematics. This policy explains what information we collect and how we use it. We aim to collect as little as possible.
+
+### Information we collect
+
+We only collect information you choose to send us. If you email us to volunteer or to get involved, we receive your email address, your name if you provide it, and whatever you include in your message (such as your mathematical background).
+
+This website is a static page. We do not use tracking cookies, advertising trackers, or analytics that identify you personally. Our host may collect standard, aggregated server logs (such as IP address and request time) for security and reliability.
+
+### How we use it
+
+- To respond to your message and coordinate volunteering or participation.
+
+- To communicate with you about the initiative.
+
+We do not sell your information, and we do not share it with third parties except as needed to operate (for example, our email provider) or where required by law.
+
+### Students and minors
+
+Some participants are children. Where a participant is a minor, we expect a parent or guardian to make contact and provide any consent needed. We keep information about students to the minimum required to run the program and do not use it for any other purpose.
+
+### Data retention
+
+We keep your information only for as long as it is useful for the initiative, and delete it on request where we are able to.
+
+### Your choices
+
+You can ask us to access, correct, or delete the information you have sent us by emailing the contact below. You can also ask us to stop contacting you at any time.
+
+### Changes
+
+We may update this policy as the initiative grows. Material changes will be reflected by updating the date above.
+
+### Contact
+
+Questions about this policy? Email theprojectfermat@gmail.com.
+
+---
+
+Page: Terms & Conditions
+URL: https://projectfermat.vercel.app/terms
+
+## Terms & Conditions
+
+Last updated: 18 September 2026
+
+Welcome to Project Fermat. By using this website or taking part in the initiative as a volunteer or participant, you agree to these terms. Please read them carefully.
+
+### About the initiative
+
+Project Fermat is a small, volunteer-based educational initiative that helps students from Class 6, expanding up to Class 12, build a foundation in olympiad mathematics. It is not a professional tutoring service, school, or commercial organization, and it charges no fees.
+
+### Volunteering
+
+- Volunteering is unpaid and offered on a goodwill basis.
+
+- We may decline or end anyone's involvement at our discretion, for any reason, to keep the program safe and effective.
+
+- Volunteers agree to interact with students respectfully and appropriately, and to follow any guidance we provide.
+
+### Participation
+
+Participation by students is voluntary. Where a participant is a minor, a parent or guardian is responsible for arranging their involvement and providing any consent required. We make no guarantee of any particular academic result, competition outcome, or placement.
+
+### Use of the website
+
+You agree not to misuse the site, for example by attempting to disrupt it, gain unauthorized access, or use it for any unlawful purpose. The content on this site is provided for information about the initiative.
+
+### Intellectual property
+
+The name "Project Fermat" and the content of this site belong to the initiative and its founders unless otherwise stated. Please don't reproduce it in a way that implies endorsement without asking.
+
+### No warranty
+
+This website and the initiative are provided "as is", without warranties of any kind. To the extent permitted by law, we are not liable for any loss arising from your use of the site or participation in the initiative.
+
+### Privacy
+
+Our handling of personal information is described in our Privacy Policy (https://projectfermat.vercel.app/privacy).
+
+### Changes
+
+We may update these terms as the initiative develops. Continued use of the site after changes means you accept the updated terms.
+
+### Contact
+
+Questions? Email theprojectfermat@gmail.com.
