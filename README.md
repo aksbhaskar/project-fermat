@@ -13,8 +13,8 @@ This repository holds the source for the website.
 ## At a glance
 
 - **Static HTML + CSS.** No build step, no framework, no dependencies.
-- **No client-side JavaScript.** The only `<script>` is the JSON-LD structured data
-  on the home page.
+- **No client-side JavaScript.** The only `<script>` on each page is its JSON-LD
+  structured data.
 - **One stylesheet** (`styles.<hash>.css`) shared by every page.
 - **Hosted on Vercel.** Every push to `main` deploys automatically.
 
@@ -43,8 +43,12 @@ privacy.html          Privacy Policy
 terms.html            Terms & Conditions
 404.html              Not found (served by Vercel for unknown routes)
 styles.<hash>.css     All styles, shared by every page
-robots.txt            Crawling rules
+robots.txt            Crawling rules (search and AI crawlers allowed)
 sitemap.xml           Sitemap for search engines
+llms.txt              Short plain-text summary of the site for AI assistants
+llms-full.txt         Full text of every page for AI assistants
+fonts/                Self-hosted Fraunces (woff2), referenced from the stylesheet
+og/                   Share images (1200 × 630), one per page
 vercel.json           Clean URLs (/mission, not /mission.html), no trailing slash
 logos/                Affiliation logos for the logo wall
 photos/               Founder portraits
@@ -58,7 +62,7 @@ favicon.ico, favicon-32.png, apple-touch-icon.png, icon-512.png
 A quiet, dark, editorial layout.
 
 - **Type:** everything is set in [Fraunces](https://fonts.google.com/specimen/Fraunces)
-  at weight 400, loaded from Google Fonts. One family and one weight; the
+  at weight 400, self-hosted from `fonts/`. One family and one weight; the
   optical-size axis separates headings from body text.
 - **Colour:** a warm **gold** is the only accent. All colours are CSS variables at the
   top of the stylesheet:
@@ -86,10 +90,11 @@ change one of these, change it on all pages. Mark the current page's nav link wi
 ### Adding a page
 
 1. Copy an existing page (for example `mission.html`) to `new-page.html`.
-2. Update `<title>`, the meta description, `<link rel="canonical">` and `og:url`.
+2. Update `<title>`, the meta description, `<link rel="canonical">`, the `og:` and
+   `twitter:` tags and the JSON-LD block. Keep the JSON-LD to facts visible on the page.
 3. Move `aria-current="page"` to the new nav link.
 4. If it belongs in the nav, add the link to the sidebar on **every** page.
-5. Add a `<url>` entry to `sitemap.xml`.
+5. Add a `<url>` entry to `sitemap.xml` and a line to `llms.txt`.
 
 Thanks to `cleanUrls`, the page is served at `/new-page`. Link to it that way, without
 the `.html` extension.
@@ -114,6 +119,8 @@ pixel WebPs displayed at 84 × 84 pixels.
 
 - Click through every page in the local preview, at desktop width and at phone width.
 - If you changed a page's content, update its `<lastmod>` in `sitemap.xml`.
+- If you changed visible text, make the same change in `llms.txt`, `llms-full.txt`
+  and that page's JSON-LD (the home page FAQ appears in all three).
 - Check that all internal links use clean paths (`/founders`, not `founders.html`).
 
 ## Deploy
