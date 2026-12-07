@@ -8,6 +8,8 @@ to look at one.
 **Live site:** [projectfermat.vercel.app](https://projectfermat.vercel.app)
 · **Get involved:** [theprojectfermat@gmail.com](mailto:theprojectfermat@gmail.com)
 
+[![The Project Fermat home page](.github/screenshot.png)](https://projectfermat.vercel.app)
+
 This repository holds the source for the website.
 
 ## At a glance
@@ -50,6 +52,7 @@ llms-full.txt         Full text of every page for AI assistants
 fonts/                Self-hosted Fraunces (woff2), referenced from the stylesheet
 og/                   Share images (1200 × 630), one per page
 vercel.json           Clean URLs (/mission, not /mission.html), no trailing slash
+.github/              CI workflow, its check script and the README screenshot
 logos/                Affiliation logos for the logo wall
 photos/               Founder portraits
 logo-256.png          Brand mark used in the lockup
@@ -122,6 +125,24 @@ pixel WebPs displayed at 84 × 84 pixels.
 - If you changed visible text, make the same change in `llms.txt`, `llms-full.txt`
   and that page's JSON-LD (the home page FAQ appears in all three).
 - Check that all internal links use clean paths (`/founders`, not `founders.html`).
+
+### Automated checks
+
+Every push and pull request runs `.github/scripts/check_site.py` (Python standard
+library only). Run it locally with:
+
+```bash
+python3 .github/scripts/check_site.py
+```
+
+It fails if:
+
+- an internal link, image, stylesheet `url()` or share image points at a page, file
+  or `#id` that does not exist, or uses a relative or `.html` path;
+- `sitemap.xml` lists a page that does not exist, misses one that does, or a page's
+  canonical URL does not match its path;
+- a hashed file name (`name.<hash>.ext`) no longer matches the first 12 characters of
+  the file's SHA-256, or a file in `fonts/`, `logos/` or `photos/` has no hash.
 
 ## Deploy
 
