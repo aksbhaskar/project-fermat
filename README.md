@@ -130,6 +130,21 @@ The Vercel GitHub integration deploys every push to `main` to
 open a pull request from a branch. Vercel normally builds a preview deployment for
 each PR, which you can review before merging.
 
+## License
+
+The website code (HTML, CSS and configuration) is released under the
+[MIT License](LICENSE), © Akshat Bhaskar.
+
+The MIT License does **not** cover the following:
+
+- The documents in `pdfs/` and the photographs in `photos/` remain
+  © Akshat Bhaskar, all rights reserved. Do not copy, modify or redistribute them
+  without written permission.
+- The logos in `logos/` belong to their respective institutions and appear here only
+  to show affiliation.
+- The Fraunces font files in `fonts/` are licensed separately under the
+  [SIL Open Font License](https://openfontlicense.org).
+
 ---
 
 An initiative by [Akshat Bhaskar](https://akshatb.com) and
